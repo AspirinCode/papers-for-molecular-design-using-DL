@@ -153,7 +153,9 @@ Manica, Matteo and Cadow, Joris and Christofidellis, Dimitrios and Dave, Ashish 
 
 
 
-
+* **AI-Augmented Medicinal Chemist: Skillsets for Resolving Uncertainty in the AI-Assisted Drug Discovery Era** [2026]  
+Rajendran Muruganantham, Subhendu K. Mohanty, Achintya Das, Santoshkumar N. Patil.  
+[J. Med. Chem.(2026)](https://doi.org/10.1021/acs.jmedchem.6c03403)  
 
 * **Diffusion Models for Small-Molecule Design** [2026]  
 Jiacai Yi, Yue Li, Dejun Jiang, Youchao Deng, Xinyu Gu, Chengkun Wu, Aiping Lu, Xiang Chen, Min Li, Tingjun Hou, Dongsheng Cao.  
