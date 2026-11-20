@@ -3014,6 +3014,9 @@ Hoogeboom, Emiel, Vıctor Garcia Satorras, Clément Vignac, and Max Welling.
 
 
 
+
+
+
 ### RL-based
 
 
@@ -3022,6 +3025,10 @@ Hoogeboom, Emiel, Vıctor Garcia Satorras, Clément Vignac, and Max Welling.
 
 
 
+
+* **Ubiquitination-Informed Reinforcement Learning Linker Generator Enables Discovery of Novel FGFR4 PROTAC Degraders** [2026]  
+Xunkai Yin, Yihui Cai, Shulan Mei, Songyun Xu, Hanyuan Zhang, Xiaoqian Peng, Wenyu Lu, Zhenzhen Zhu, Wenzhuo Xu, Zhe Zheng, Weijiang Lin, Yang Hu, Lihong Hu, Jian Liu.  
+[J. Med. Chem.(2026)](https://doi.org/10.1021/acs.jmedchem.6c02194)  
 
 * **MolHop: Scaffold-Hopping Molecular Design with Agentic Reinforcement Learning** [2026]  
   Yanyi Su, Chenyan Wang, Yulei Gong, Yeyun Chen, Xiaohui Yang, Jun Cheng.  
