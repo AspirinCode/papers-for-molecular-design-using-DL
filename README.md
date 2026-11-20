@@ -2400,7 +2400,9 @@ Lee, Seul, Dong Bok Lee, and Sung Ju Hwang.
 
 
 
-
+* **Nahual: A Sequence Model for Language and Atoms** [2026]  
+Austin H. Cheng, Marcel Müller, Andreas Burger, Yeonghun Kang, Tsz Wai Ko, Marta Skreta, Luka Mucko, Ella Miray Rajaonson, Cher Tian Ser, Jérôme F. Gonthier, Alex Zook, Varinia Bernales, Alán Aspuru-Guzik.  
+  [NeurIPS 2026](https://doi.org/10.48550/arXiv.2611.19072) |  [code](https://github.com/the-matter-lab/nahual)  
 
 * **Diffusion Models for Small-Molecule Design** [2026]  
 Jiacai Yi, Yue Li, Dejun Jiang, Youchao Deng, Xinyu Gu, Chengkun Wu, Aiping Lu, Xiang Chen, Min Li, Tingjun Hou, Dongsheng Cao.  
