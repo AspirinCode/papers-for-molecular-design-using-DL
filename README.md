@@ -153,6 +153,12 @@ Manica, Matteo and Cadow, Joris and Christofidellis, Dimitrios and Dave, Ashish 
 
 
 
+
+
+* **Artificial Intelligence for Generating Drug-like Molecules: A Taxonomy of Methods and Evaluation Strategies** [2026]  
+Chia-Chu Fan, Emily Wittrup, Morgen Henry, Gilbert S. Omenn, Kayvan Najarian.  
+[J. Chem. Inf. Model.(2026)](https://doi.org/10.1021/acs.jcim.6c02793)  
+
 * **AI-Augmented Medicinal Chemist: Skillsets for Resolving Uncertainty in the AI-Assisted Drug Discovery Era** [2026]  
 Rajendran Muruganantham, Subhendu K. Mohanty, Achintya Das, Santoshkumar N. Patil.  
 [J. Med. Chem.(2026)](https://doi.org/10.1021/acs.jmedchem.6c03403)  
