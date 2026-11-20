@@ -155,6 +155,12 @@ Manica, Matteo and Cadow, Joris and Christofidellis, Dimitrios and Dave, Ashish 
 
 
 
+
+
+* **Inverse Design of Inorganic Compounds with Generative AI** [2026]  
+Hannes Kneiding, Lucía Morán-González, Nishamol Kuriakose, Ainara Nova, David Balcells.  
+[Journal American Chemical Society(2026)](https://doi.org/10.1021/jacs.6c18007)  
+
 * **Artificial Intelligence for Generating Drug-like Molecules: A Taxonomy of Methods and Evaluation Strategies** [2026]  
 Chia-Chu Fan, Emily Wittrup, Morgen Henry, Gilbert S. Omenn, Kayvan Najarian.  
 [J. Chem. Inf. Model.(2026)](https://doi.org/10.1021/acs.jcim.6c02793)  
