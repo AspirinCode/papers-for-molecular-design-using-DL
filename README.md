@@ -5003,7 +5003,9 @@ ZHANG Z, Liu Q.
 
 
 
-
+* **A Staged Reaction Optimisation Workflow for Fragment-to-Lead Elaboration** [2026]  
+ Sebastian Soritz, Zhen Guo, Nicholas Jose, et al.  
+  [ChemRxiv.(2026)](https://doi.org/10.26434/chemrxiv.15011913/v1)  
 
 * **STAMP as a topology-aware molecular language for fragment-level learning and editing** [2026]  
  Yuxuan Ren, Jiatong Li, Ziqiao Meng, Yatao Bian.  
