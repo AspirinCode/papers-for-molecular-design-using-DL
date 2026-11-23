@@ -1152,6 +1152,11 @@ Jieyu Jin, Dong Wang, Guqin Shi, Jingxiao Bao, Jike Wang, Haotian Zhang, Peichen
 
 
 
+
+* **ChemEidos: Synthesis-Aware Multimodal Foundation Models for Domain-Specific Generative Design** [2026]  
+Jacob M. Remington, Elizabeth H. Frush, David A. Pardoe, et al.  
+  [ChemRxiv.(2026)](https://doi.org/10.26434/chemrxiv.15010851/v1)  
+
 * **TACFormer: Transformer-Based Generative Model for Target-Conditioned De Novo PROTAC Design**  [2026]  
  Yossra Gharbi, Rocío Mercado.  
   [arXiv:2610.39891(2026)](https://doi.org/10.48550/arXiv.2610.39891)  
@@ -1645,7 +1650,12 @@ Li, C., Yamanishi, Y.
 
 
 
-* **Generative AI-Driven Interpolation of Cross-Family Kinase Space: Discovery of Dual-Targeting Degraders of IRAK4 and TYK2** [2026]   
+
+* **ChemEidos: Synthesis-Aware Multimodal Foundation Models for Domain-Specific Generative Design** [2026]  
+Jacob M. Remington, Elizabeth H. Frush, David A. Pardoe, et al.  
+  [ChemRxiv.(2026)](https://doi.org/10.26434/chemrxiv.15010851/v1)  
+
+* **Generative AI-Driven Interpolation of Cross-Family Kinase Space: Discovery of Dual-Targeting Degraders of IRAK4 and TYK2** [2026]  
 Meng Fang, Zhouli Yang, Jiamu Cai, Yi Cai, Chaoguo Cao, Tianlei Li, Chao Zhang, Xiuyun Sun, Yu Rao.  
   [J. Med. Chem.(2026)](https://doi.org/10.1021/acs.jmedchem.6c00913)  
 
