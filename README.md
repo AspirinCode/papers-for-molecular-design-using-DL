@@ -780,7 +780,9 @@ Jiang, Runxuan, Tarun Gogineni, Joshua Kammeraad, Yifei He, Ambuj Tewari, and Pa
 
 
 
-
+* **Quantifying multi-objective optimization in generative chemistry for molecule design**  [2026]  
+ Torren-Peraire, P., Schneider, N., Rodríguez-Pérez, R. et al.  
+  [J Cheminform (2026)](https://doi.org/10.1186/s13321-026-01336-w) | [code](https://github.com/Novartis/moo-evaluation-framework)  
 
 * **Zatom-2: Multitask Pretraining on Atomistic Data for Generative Modeling across Domains**  [2026]  
  Miruna Cretu, Alex Abrudan, Antonia Panescu, Tynan Perez, Rishabh Anand, N. Benjamin Erichson, Michael W. Mahoney, Samuel Blau, Joseph Jacobson, Rafael Gómez-Bombarelli, Rex Ying, Tuomas Knowles, Pietro Liò, Alex Morehead.  
