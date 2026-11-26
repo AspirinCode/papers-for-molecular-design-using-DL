@@ -3040,6 +3040,12 @@ Hoogeboom, Emiel, Vıctor Garcia Satorras, Clément Vignac, and Max Welling.
 
 
 
+
+
+* **FragDockRL: A Reinforcement Learning Method for Fragment-Based Ligand Design via Building-Block Assembly and Tethered Docking** [2026]  
+  Seung Hwan Hong, Hyunsoo Kim, Sejin Kim, Soosung Kang.  
+  [ J. Chem. Inf. Model. (2026)](https://doi.org/10.1021/acs.jcim.6c02851) |  [code](https://github.com/novelism/FragDock)  
+
 * **Ubiquitination-Informed Reinforcement Learning Linker Generator Enables Discovery of Novel FGFR4 PROTAC Degraders** [2026]  
 Xunkai Yin, Yihui Cai, Shulan Mei, Songyun Xu, Hanyuan Zhang, Xiaoqian Peng, Wenyu Lu, Zhenzhen Zhu, Wenzhuo Xu, Zhe Zheng, Weijiang Lin, Yang Hu, Lihong Hu, Jian Liu.  
 [J. Med. Chem.(2026)](https://doi.org/10.1021/acs.jmedchem.6c02194)  
@@ -4974,6 +4980,9 @@ Lim, Jaechang, Sang-Yeon Hwang, Seokhyun Moon, Seungsu Kim, and Woo Youn Kim.
 
 
 
+
+
+
 * **Learning Subpocket Prototypes for Generalizable Structure-based Drug Design** [2023]   
 ZHANG Z, Liu Q.  
 [ICML'23: Proceedings of the 40th International Conference on Machine Learning (2023)](https://dl.acm.org/doi/10.5555/3618408.3620143) |  [code](https://github.com/zaixizhang/DrugGPS_ICML23) 
@@ -5014,6 +5023,10 @@ ZHANG Z, Liu Q.
 
 
 
+
+* **FragDockRL: A Reinforcement Learning Method for Fragment-Based Ligand Design via Building-Block Assembly and Tethered Docking** [2026]  
+  Seung Hwan Hong, Hyunsoo Kim, Sejin Kim, Soosung Kang.  
+  [J. Chem. Inf. Model. (2026)](https://doi.org/10.1021/acs.jcim.6c02851) |  [code](https://github.com/novelism/FragDock)  
 
 * **A Staged Reaction Optimisation Workflow for Fragment-to-Lead Elaboration** [2026]  
  Sebastian Soritz, Zhen Guo, Nicholas Jose, et al.  
