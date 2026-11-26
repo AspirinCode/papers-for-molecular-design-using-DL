@@ -75,6 +75,13 @@ https://pubchem.ncbi.nlm.nih.gov/
 
 
 
+
+
+
+* **Quantifying multi-objective optimization in generative chemistry for molecule design**  [2026]  
+ Torren-Peraire, P., Schneider, N., Rodríguez-Pérez, R. et al.  
+  [J Cheminform (2026)](https://doi.org/10.1186/s13321-026-01336-w) | [code](https://github.com/Novartis/moo-evaluation-framework)  
+
 * **Deep-learning-based de novo discovery and design of therapeutics that reverse disease-associated transcriptional phenotypes**  [2026]  
  Xing, J., Tan, M., Leshchiner, D., Sun, M., Abdelgied, M., Huang, L., Paithankar, S., Uhl, K., Shankar, R., Lisabeth, E. and Aleiwi, B.  
   [Cell (2026)](https://doi.org/10.1016/j.cell.2026.02.016) | [code](https://github.com/Bin-Chen-Lab/GPS)  
@@ -90,7 +97,14 @@ https://pubchem.ncbi.nlm.nih.gov/
 
 
 
+
+
+
 ### RNN-based
+
+
+
+
 
 
 
