@@ -3040,11 +3040,13 @@ Hoogeboom, Emiel, Vıctor Garcia Satorras, Clément Vignac, and Max Welling.
 
 
 
-
+* **An Uncertainty-Aware Hierarchical Reinforcement Learning Framework for the Conditional Generation of Optoelectronic Molecules** [2026]  
+  Xinxin Niu, Yixuan Xin, Yajing Sun.  
+  [J. Chem. Theory Comput.(2026)](https://doi.org/10.1021/acs.jctc.6c01827)  
 
 * **FragDockRL: A Reinforcement Learning Method for Fragment-Based Ligand Design via Building-Block Assembly and Tethered Docking** [2026]  
   Seung Hwan Hong, Hyunsoo Kim, Sejin Kim, Soosung Kang.  
-  [ J. Chem. Inf. Model. (2026)](https://doi.org/10.1021/acs.jcim.6c02851) |  [code](https://github.com/novelism/FragDock)  
+  [J. Chem. Inf. Model. (2026)](https://doi.org/10.1021/acs.jcim.6c02851) |  [code](https://github.com/novelism/FragDock)  
 
 * **Ubiquitination-Informed Reinforcement Learning Linker Generator Enables Discovery of Novel FGFR4 PROTAC Degraders** [2026]  
 Xunkai Yin, Yihui Cai, Shulan Mei, Songyun Xu, Hanyuan Zhang, Xiaoqian Peng, Wenyu Lu, Zhenzhen Zhu, Wenzhuo Xu, Zhe Zheng, Weijiang Lin, Yang Hu, Lihong Hu, Jian Liu.  
