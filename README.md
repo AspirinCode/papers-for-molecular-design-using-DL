@@ -5818,7 +5818,9 @@ Milad Masrouri, Kamalendu Paul, Zhao Qin.
 
 
 
-
+* **Accelerating inverse materials design using generative diffusion models with reinforcement learning**  [2026]  
+ Chen, J., Guo, J., Fako, E. et al.  
+  [Nat Mach Intell (2026)](https://doi.org/10.1038/s42256-026-01334-5) |  [code](https://github.com/schwallergroup/matinvent)  
 
 * **Inverse materials design via joint generation of crystal structures and local electronic descriptors**  [2026]  
  Okuda, I., Takahara, I. & Mizoguchi, T.  
@@ -5882,7 +5884,9 @@ Milad Masrouri, Kamalendu Paul, Zhao Qin.
 
 
 
-
+* **Accelerating inverse materials design using generative diffusion models with reinforcement learning**  [2026]  
+ Chen, J., Guo, J., Fako, E. et al.  
+  [Nat Mach Intell (2026)](https://doi.org/10.1038/s42256-026-01334-5) |  [code](https://github.com/schwallergroup/matinvent)  
 
 * **Surrogate-Gated Generation and Foundation-Model Embeddings for Bayesian Materials Design**  [2026]   
  Sk Md Ahnaf Akif Alvi, Jan Janssen, Danny Perez, Douglas Allaire, Raymundo Arroyave.   
