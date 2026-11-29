@@ -2410,7 +2410,9 @@ Lee, Seul, Dong Bok Lee, and Sung Ju Hwang.
 
 
 
-
+* **Fragment-aware latent diffusion with Pareto-guided reinforcement learning enables experimentally supported multi-objective molecular design** [2026]  
+Kai Xu, Li Qin, Yanan Tian, Kangliang Pan, Weihong Li, Kewei Zhou, Shaolong Lin, Jieying Zang, Chenchen Wang, Yuquan Li, Huanxiang Liu, Xiaojun Yao.  
+  [Advanced Science (2026)](https://doi.org/10.1002/advs.78652) |  [code](https://github.com/lfs119/FLDR)  
 
 * **Nahual: A Sequence Model for Language and Atoms** [2026]  
 Austin H. Cheng, Marcel Müller, Andreas Burger, Yeonghun Kang, Tsz Wai Ko, Marta Skreta, Luka Mucko, Ella Miray Rajaonson, Cher Tian Ser, Jérôme F. Gonthier, Alex Zook, Varinia Bernales, Alán Aspuru-Guzik.  
@@ -5019,12 +5021,22 @@ ZHANG Z, Liu Q.
 
 
 
+
+
+
+
 ### Fragment-based DMGs
 
 
 
 
 
+
+
+
+* **Fragment-aware latent diffusion with Pareto-guided reinforcement learning enables experimentally supported multi-objective molecular design** [2026]  
+Kai Xu, Li Qin, Yanan Tian, Kangliang Pan, Weihong Li, Kewei Zhou, Shaolong Lin, Jieying Zang, Chenchen Wang, Yuquan Li, Huanxiang Liu, Xiaojun Yao.  
+  [Advanced Science (2026)](https://doi.org/10.1002/advs.78652) |  [code](https://github.com/lfs119/FLDR)  
 
 * **FragDockRL: A Reinforcement Learning Method for Fragment-Based Ligand Design via Building-Block Assembly and Tethered Docking** [2026]  
   Seung Hwan Hong, Hyunsoo Kim, Sejin Kim, Soosung Kang.  
