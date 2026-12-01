@@ -4293,7 +4293,9 @@ Shi, C., Xu, M., Zhu, Z., Zhang, W., Zhang, M., & Tang, J.
 
 
 
-
+* **Pocket-based 3D molecular generation: binding-environment representations and pocket adaptability** [2026]  
+Rong Qian, Tingfei Zhu, Jiacai Yi, Woruo Chen, Lei Wang, Yanjing Duan, Ling Zhang, Jin Liu, Aiping Lyu, Dongsheng Cao, Bo Huang.  
+  [Digital Discovery(2026)](https://doi.org/10.1039/d6dd00558f)  
 
 * **MLIPDiff: Guiding Denoising Diffusion Models for Structure-Based Drug Design via Machine-Learned Interatomic Potentials** [2026]  
 Yiyan Liao, Amin Tavakoli, Yu Zhang, Anima Anandkumar.  
