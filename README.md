@@ -155,7 +155,9 @@ Manica, Matteo and Cadow, Joris and Christofidellis, Dimitrios and Dave, Ashish 
 
 
 
-
+* **Generative models in industrial drug discovery: perspectives from REINVENT** [2026]  
+Jon Paul Janet.  
+[Chem. Sci.(2026)](https://doi.org/10.1039/d6sc06542b)  
 
 * **Inverse Design of Inorganic Compounds with Generative AI** [2026]  
 Hannes Kneiding, Lucía Morán-González, Nishamol Kuriakose, Ainara Nova, David Balcells.  
@@ -779,6 +781,12 @@ Jiang, Runxuan, Tarun Gogineni, Joshua Kammeraad, Yifei He, Ambuj Tewari, and Pa
 
 
 
+
+
+
+* **Evaluation of Custom REINVENT Priors Trained on Synthetically Accessible Chemical Spaces for Generative Molecular Design**  [2026]  
+ Sergey Sosnin, Oleksandr Zhadovets, Anna Kapeliukha, Mariana Perebyinis, Olha Semenenko, Mykola Protopopov, Olga Tarkhanova.  
+  [J. Chem. Inf. Model.(2026)](https://doi.org/10.1021/acs.jcim.6c02707) | [code](https://github.com/sergsb/REViewer)  
 
 * **Quantifying multi-objective optimization in generative chemistry for molecule design**  [2026]  
  Torren-Peraire, P., Schneider, N., Rodríguez-Pérez, R. et al.  
