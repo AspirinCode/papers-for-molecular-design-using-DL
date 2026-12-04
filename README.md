@@ -2095,6 +2095,14 @@ Guimaraes, G.L., Sanchez-Lengeling, B., Outeiral, C., Farias, P.L.C. and Aspuru-
 
 
 
+
+
+
+
+* **MolGPF: A Periodic-Table-Wide Generative Pre-trained Flow Model for 3D Molecules** [2026]  
+ Shangqian Chen, Guojiang Zhao, Jiawen Wang, Jiankun Wang, Hongshuai Wang, Zhifeng Gao, Linfeng Zhang.  
+  [arXiv:2612.00782(2026)](https://doi.org/10.48550/arXiv.2612.00782)  
+
 * **Hierarchical Phase Transitions in Bayesian Flow Networks Enable Training-Free Molecular Design** [2026]  
  Liangji Zhou, Yuanqiu Chen, Tongtong Chen, Yijuan Huang, Qihao Pan, Si Li, Chenyu Gou, Meiqiong Fan, Yu Gao.  
   [J. Chem. Inf. Model.(2026)](https://doi.org/10.1021/acs.jcim.6c01538)  
