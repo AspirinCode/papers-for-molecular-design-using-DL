@@ -1048,7 +1048,9 @@ Santana, M.V.S., Silva-Jr, F.P.
 
 
 
-
+* **Prefix-Conditioned Boltzmann Generators** [2026]  
+ Niklas Rindtorff, Alexander Tong.  
+  [arXiv:2611.38317(2026)](https://doi.org/10.48550/arXiv.2611.38317) |  [code](https://github.com/NiklasTR/pbg)  
 
 * **NEAT-POCKET: Pocket-Conditioned Autoregressive 3D Molecular Generation with a Neighborhood-Guided Set Transformer** [2026]  
  Roxane Axel Jacob, Daniel Rose, Thierry Langer, Johannes Kirchmair.  
