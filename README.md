@@ -4919,6 +4919,12 @@ Yangyang Chen, Zixu Wang, Lei Wang, Jianmin Wang, Pengyong Li, Dongsheng Cao, Xi
 
 
 
+
+
+* **Scaffold-guided generative AI for Type I photosensitizer design in hypoxic photodynamic therapy** [2026]  
+  Xiao-Zhi Wang, Shu-Fa Long, Ya-Cong Liao, Xiao-Yue Yin, Juan Zeng, Hai-Long Wu, Meng-Qin Liu, Wen Chen, Tong Wang, Lin Yuan.  
+  [Chem. Sci.(2026)](https://doi.org/10.1039/d6sc07010h) | [code](https://github.com/Xiaozhi-Wang99/PSGenerator)  
+
 * **MolHop: Scaffold-Hopping Molecular Design with Agentic Reinforcement Learning** [2026]  
   Yanyi Su, Chenyan Wang, Yulei Gong, Yeyun Chen, Xiaohui Yang, Jun Cheng.  
   [arXiv:2610.19920(2026)](https://doi.org/10.48550/arXiv.2610.19920)  
@@ -4927,7 +4933,7 @@ Yangyang Chen, Zixu Wang, Lei Wang, Jianmin Wang, Pengyong Li, Dongsheng Cao, Xi
   Irene Pachon-Angona, Carl C. G. Schiebroek, Manuel G. Schriefer Treiber, et al.  
   [ChemRxiv. (2026)](https://doi.org/10.26434/chemrxiv.15008337/v1)  
 
-* **Scaffold-based evaluation metrics for fair comparison of molecular generators** [2025]  
+* **Scaffold-based evaluation metrics for fair comparison of molecular generators** [2026]  
   Fil, V., Van Den Broek, R.L., Šícho, M. et al.  
   [J Cheminform 18, 84 (2026)](https://doi.org/10.1186/s13321-026-01213-6) |  [code](https://github.com/filvaleriia/scaffold-based-metrics)  
 
