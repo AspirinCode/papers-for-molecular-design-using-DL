@@ -155,6 +155,12 @@ Manica, Matteo and Cadow, Joris and Christofidellis, Dimitrios and Dave, Ashish 
 
 
 
+
+
+* **Towards a unified evaluation framework: a review of synthesizability-aware drug design** [2026]  
+Marios Gavrielatos, David R. Koes.  
+[ChemRxiv.(2026)](https://doi.org/10.26434/chemrxiv.15013298/v1)  
+
 * **Generative models in industrial drug discovery: perspectives from REINVENT** [2026]  
 Jon Paul Janet.  
 [Chem. Sci.(2026)](https://doi.org/10.1039/d6sc06542b)  
