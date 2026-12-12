@@ -5864,6 +5864,12 @@ Milad Masrouri, Kamalendu Paul, Zhao Qin.
 
 
 
+
+
+* **MatterGen2: Inverse design of inorganic materials with up to 100 atoms**  [2026]  
+ Daniel Zügner, Andrew Fowler, Max Großmann, Daniel de Souza, Bastiaan S. Veeling, Cristiana Diaconu, Arnab Mondal, Yuhyun Cha, Rui Jiao, Yeqi Bai, Fabian L. Thiemann, Rafał Karczewski, Rianne van den Berg, Luigi Carratino, Maik Riechert, Hannes Schulz, Deniz Gunceler, Ryota Tomioka, Roberto Sordillo, Rosa De Rosa, Shoko Ueda, Tian Xie, Claudio Zeni, Robert Pinsler.  
+  [arXiv:2612.17224(2026)](https://doi.org/10.48550/arXiv.2612.17224)  
+
 * **Accelerating inverse materials design using generative diffusion models with reinforcement learning**  [2026]  
  Chen, J., Guo, J., Fako, E. et al.  
   [Nat Mach Intell (2026)](https://doi.org/10.1038/s42256-026-01334-5) |  [code](https://github.com/schwallergroup/matinvent)  
@@ -5977,7 +5983,9 @@ Milad Masrouri, Kamalendu Paul, Zhao Qin.
 
 
 
-
+* **MatterGen2: Inverse design of inorganic materials with up to 100 atoms**  [2026]  
+ Daniel Zügner, Andrew Fowler, Max Großmann, Daniel de Souza, Bastiaan S. Veeling, Cristiana Diaconu, Arnab Mondal, Yuhyun Cha, Rui Jiao, Yeqi Bai, Fabian L. Thiemann, Rafał Karczewski, Rianne van den Berg, Luigi Carratino, Maik Riechert, Hannes Schulz, Deniz Gunceler, Ryota Tomioka, Roberto Sordillo, Rosa De Rosa, Shoko Ueda, Tian Xie, Claudio Zeni, Robert Pinsler.  
+  [arXiv:2612.17224(2026)](https://doi.org/10.48550/arXiv.2612.17224)  
 
 * **Portfolio-Based Constrained Multi-Objective Bayesian Optimization for Materials Design**  [2026]  
  Sushant Sinha, Christofer Hardcastle, Robert Robinson, Shakti Prasad Padhy, Brent Vela, Douglas Allaire, Raymundo Arroyave.  
