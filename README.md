@@ -441,7 +441,9 @@ Ye Buehler, Sacha Javor, Jean-Louis Reymond.
 
 
 
-
+* **FlexBench: In Silico and In Vitro Benchmarking of Structure-Based AI for Small Molecule Drug Design** [2026]  
+Kyle Swanson, Dabrick Brill, Raktim Mitra, Swetha Srinivasan, Marion Lanier, Esther Martinborough, Sylvain Gariel, Alexander S. Powers.  
+[bioRxiv(2026)](https://doi.org/10.64898/2026.11.24.769037)  
 
 * **Evaluating generative models for structure-based drug discovery from de novo design to lead optimization** [2026]  
 Cao, D., Fan, Z., Yu, J. et al.  
