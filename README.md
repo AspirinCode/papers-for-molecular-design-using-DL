@@ -424,6 +424,13 @@ A Molecular Benchmark for Disease and Target Based Machine Learning
 https://github.com/LumosBio/MolData  
 
 
+
+
+
+* **Small-molecule data splitting for machine learning in drug design** [2026]  
+Truong, CM., To, VT., Truong, GB. et al.  
+[npj Drug Discov. 3, 61 (2026)](https://doi.org/10.1038/s44386-026-00105-x)  
+
 * **Sampling a trillion-sized GDB-20 database of drug-like molecules by generative artificial intelligence** [2026]  
 Ye Buehler, Sacha Javor, Jean-Louis Reymond.  
 [Digital Discovery(2026)](https://doi.org/10.1039/d6dd00213g) |  [code](https://github.com/reymond-group/GDB-ML) |  [Zenodo](https://doi.org/10.5281/zenodo.17368725) |  [data](https://gdb.unibe.ch/downloads/)  
