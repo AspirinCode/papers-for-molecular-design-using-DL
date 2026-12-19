@@ -1178,7 +1178,9 @@ Jieyu Jin, Dong Wang, Guqin Shi, Jingxiao Bao, Jike Wang, Haotian Zhang, Peichen
 
 
 
-
+* **PockLigGPT: Pocket-Sequence-Conditioned Molecular Generation with GPTs and RL**  [2026]  
+Pablo Varas Pardo, Guillermo Marcos-Ayuso, Eugenia Ulzurrun, David Ríos Insua, Nuria E. Campillo.  
+  [J. Chem. Inf. Model. (2026)](https://doi.org/10.1021/acs.jcim.6c01980) | [code](https://github.com/pvaras8/PockLigGPT_official.git)  
 
 * **ChemEidos: Synthesis-Aware Multimodal Foundation Models for Domain-Specific Generative Design** [2026]  
 Jacob M. Remington, Elizabeth H. Frush, David A. Pardoe, et al.  
@@ -3073,7 +3075,9 @@ Hoogeboom, Emiel, Vıctor Garcia Satorras, Clément Vignac, and Max Welling.
 
 
 
-
+* **PockLigGPT: Pocket-Sequence-Conditioned Molecular Generation with GPTs and RL**  [2026]  
+Pablo Varas Pardo, Guillermo Marcos-Ayuso, Eugenia Ulzurrun, David Ríos Insua, Nuria E. Campillo.  
+  [J. Chem. Inf. Model. (2026)](https://doi.org/10.1021/acs.jcim.6c01980) | [code](https://github.com/pvaras8/PockLigGPT_official.git)  
 
 * **An Uncertainty-Aware Hierarchical Reinforcement Learning Framework for the Conditional Generation of Optoelectronic Molecules** [2026]  
   Xinxin Niu, Yixuan Xin, Yajing Sun.  
@@ -4325,6 +4329,11 @@ Shi, C., Xu, M., Zhu, Z., Zhang, W., Zhang, M., & Tang, J.
 
 
 
+
+
+* **PockLigGPT: Pocket-Sequence-Conditioned Molecular Generation with GPTs and RL**  [2026]  
+Pablo Varas Pardo, Guillermo Marcos-Ayuso, Eugenia Ulzurrun, David Ríos Insua, Nuria E. Campillo.  
+  [J. Chem. Inf. Model. (2026)](https://doi.org/10.1021/acs.jcim.6c01980) | [code](https://github.com/pvaras8/PockLigGPT_official.git)  
 
 * **Pocket-based 3D molecular generation: binding-environment representations and pocket adaptability** [2026]  
 Rong Qian, Tingfei Zhu, Jiacai Yi, Woruo Chen, Lei Wang, Yanjing Duan, Ling Zhang, Jin Liu, Aiping Lyu, Dongsheng Cao, Bo Huang.  
